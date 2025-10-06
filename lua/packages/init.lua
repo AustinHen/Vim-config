@@ -1,0 +1,7 @@
+require("packages.harpoon")
+require("packages.telescope")
+require("packages.treesitter")
+require("packages.lsp")
+require("packages.gitdiff")
+require("packages.filetree")
+require("packages.bar")
