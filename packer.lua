@@ -29,7 +29,10 @@ return require('packer').startup(function(use)
     }
     use 'preservim/tagbar'
     --purty
-    use {'nvim-treesitter/nvim-treesitter'}
+    use {
+        'nvim-treesitter/nvim-treesitter',
+        run = ':TSUpdate',
+    }
     --file markers
     use {'theprimeagen/harpoon'}
     --lsp
